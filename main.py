@@ -11,7 +11,8 @@ import os
 import sys
 
 # The line: a one-variable rename inflated into a 214-file diff, with a
-# sign-off that admits nothing. Drafted fresh for this bounty.
+# sign-off that admits nothing. The punchline is the ratio: one renamed
+# variable, 214 files touched, a four-figure diff. Drafted fresh for this bounty.
 LINE = "small refactor: renamed one variable across 214 files, +3,104 -2,987 lines, tests pass (probably)"
 
 MAX_CHARS = 140
